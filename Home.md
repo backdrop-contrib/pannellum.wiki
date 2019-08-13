@@ -5,7 +5,7 @@ Welcome to the pannellum wiki!
 @keiserjb notes: 
 > I installed the module and it works great when testing on desktop.  I viewed the page on my iPad and iPhone and got this error.  It seems strange because I've never had to resize a 360 image before.
 > 
-> ![image](https://user-images.githubusercontent.com/41843284/62431225-7eabb080-b6f3-11e9-9648-5b033ecedb17.png)
+> ![This panorama is too big for your device!](https://user-images.githubusercontent.com/41843284/62431225-7eabb080-b6f3-11e9-9648-5b033ecedb17.png)
 > 
 > I reduced the image to 4096px wide in Photoshop and it works just fine. If anyone else encounters the problem that solves it.
 
